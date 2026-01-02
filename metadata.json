@@ -1,0 +1,5 @@
+{
+  "name": "AI Copilot: Steering Control",
+  "description": "An interactive demonstration of human-centric AI collaboration, showing how AI should assist without taking over the driver's seat. Features real-time ghost-text suggestions and control-sharing visualizations.",
+  "requestFramePermissions": []
+}
